@@ -1,0 +1,52 @@
+[1. Configuration management plan](./1.%20Configuration%20management%20plan)
+
+* [1.1 Introduction](./1.1%20Introduction)
+* [ 1.2 Software Configuration Management](./1.2%20Software%20Configuration%20Management)
+  * [1.2.1 SCM Roles and Responsibilities](./1.2.1%20SCMRoles%20and%20Responsibilities)
+  * [1.2.2 Non-SCM members -\> Dev Team](./1.2.2%20Non-SCM%20members)
+*  [1.3 Software Configuration Management Activities](./1.3%20Softwarec%20Configuration%20Management%20Activities)
+  * [1.3.1 Configuration Identification](./1.3.1%20Configuration%20Identification)
+  * [1.3.2 Configuration Control](./1.3.2%20Configuration%20Control)
+  * [1.3.3 Backup and Recovery Planning](./1.3.3%20Backup%20and%20Recovery%20Planning)
+* [1.4 Configuration Status And Accounting](./1.4%20Configuration%20Status%20And%20Accounting)
+* [1.5 Framework and Tools for Effective SCM Practices](./1.5%20Framework%20and%20Tools%20for%20Effective%20SCM%20Practices)
+* [1.6 Glossary ](./1.6%20Glossary)
+
+[2. Test Case Outline](./2.%20Test%20Case%20Outline)
+
+* [2.1 Introduction](./2.1%20Introduction)
+  * [2.1.1 Document Identifier](./2.1.1%20Document%20Identifier)
+  * [2.1.2 Scope](./2.1.2%20Scope)
+  * [2.1.3 References](./2.1.3%20References)
+  * [2.1.4 Glossary](./2.1.4%20Glossary)
+* [2.2 Details](./2.2%20Details)
+  * [2.2.1 Test Case Identifier](./2.2.1%20Test%20case%20identifier)
+  * [2.2.2 Goal or Associated Requirement/Functionality](./2.2.2%20Goal%20or%20Associated%20Requirement/Functionality)
+  * [2.2.3 Inputs](./2.2.3%20Inputs)
+  * [2.2.4 Initial State or Preconditions](./2.2.4%20Initial%20State%20or%20Preconditions)
+  * [2.2.5 Expected Results](./2.2.5%20Expected%20Results)
+  * [2.2.6 Special Procedures or STEPS](./2.2.6%20Special%20Procedures%20or%20STEPS)
+  * [2.2.7 Dependence on other cases](./2.2.7%20Dependence%20on%20other%20cases)
+
+[3. Test Case Specification](./3.%20Test%20Case%20Specification)
+
+* [3.1 Introduction](./3.1%20Introduction)
+  * [3.1.1 Document Identifier](./3.1.1%20Document%20Identifier)
+  * [3.1.2 Scope](./3.1.2%20Scope)
+  * [3.1.3 References](./3.1.3%20References)
+  * [3.1.4 Glossary](./3.1.4%20Glossary)
+* [3.2 Items to Test](./3.2%20Items%20to%20Test)
+* [3.3 Details of the testing approach](./3.3%20Details%20of%20the%20testing%20approach)
+* [3.4 Test Identification](./3.4%20Test%20Identification)
+* [3.5 Feature pass or fail criteria](./3.5%20Feature%20pass%20or%20fail%20criteria)
+
+[4. Diagrams](./4.%20Diagrams)
+
+* [4.1 Use Cases Diagram](./4.1%20Use%20Cases%20Diagram)
+* [4.2 Activity Diagram](./4.2%20Activity%20Diagram)
+* [4.3 Components Diagram](./4.1%20Components%20Diagram)
+* [4.4 Class Diagram](./4.2%20Class%20Diagram)
+
+[5. Sources](./5.%20Sources)
+
+[6. Attachments](./6.%20Attachments)
