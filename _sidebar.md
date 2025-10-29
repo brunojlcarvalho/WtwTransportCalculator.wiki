@@ -4,7 +4,7 @@
 * [ 1.2 Software Configuration Management](./1.2%20Software%20Configuration%20Management)
   * [1.2.1 SCM Roles and Responsibilities](./1.2.1%20SCMRoles%20and%20Responsibilities)
   * [1.2.2 Non-SCM members -\> Dev Team](./1.2.2%20Non-SCM%20members)
-*  [1.3 Software Configuration Management Activities](./1.3%20Softwarec%20Configuration%20Management%20Activities)
+*  [1.3 Software Configuration Management Activities](./1.3%20Software%20Configuration%20Management%20Activities)
   * [1.3.1 Configuration Identification](./1.3.1%20Configuration%20Identification)
   * [1.3.2 Configuration Control](./1.3.2%20Configuration%20Control)
   * [1.3.3 Backup and Recovery Planning](./1.3.3%20Backup%20and%20Recovery%20Planning)
