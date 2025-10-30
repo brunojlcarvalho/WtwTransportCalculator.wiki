@@ -9,8 +9,9 @@
   * [1.3.2 Configuration Control](./1.3.2%20Configuration%20Control)
   * [1.3.3 Backup and Recovery Planning](./1.3.3%20Backup%20and%20Recovery%20Planning)
 * [1.4 Configuration Status And Accounting](./1.4%20Configuration%20Status%20And%20Accounting)
-* [1.5 Framework and Tools for Effective SCM Practices](./1.5%20Framework%20and%20Tools%20for%20Effective%20SCM%20Practices)
-* [1.6 Glossary ](./1.6%20Glossary)
+* [1.5 Labels, Boards and Branches](./1.5%Labels%20Boards%Branches)
+* [1.6 Framework and Tools for Effective SCM Practices](./1.5%20Framework%20and%20Tools%20for%20Effective%20SCM%20Practices)
+* [1.7 Glossary ](./1.6%20Glossary)
 
 [2. Test Case Outline](./2.%20Test%20Case%20Outline)
 
