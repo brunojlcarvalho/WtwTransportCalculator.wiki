@@ -1,3 +1,6 @@
+---
+title: Home
+---
 # Transport Chain Carbon Footprint Calculator Project
 
 - [1. Configuration management plan](Configuration-management-plan)
