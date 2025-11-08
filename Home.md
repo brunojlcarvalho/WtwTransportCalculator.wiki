@@ -5,6 +5,7 @@ title: Home
 
 
 
+
 # Transport Chain Carbon Footprint Calculator Project
 
 - [1. Configuration management plan](1.-Configuration-management-plan)
@@ -47,7 +48,7 @@ title: Home
 - [4. Diagrams](4.-Diagrams)
   - [4.1 Use Cases Diagram](4.1-Use-Cases-Diagram)
   - [4.2 Activity Diagram](4.2-Activity-Diagram)
-  - [4.3 Components Diagram](4.3-Components-Diagram)
+  - [4.3 Components Diagram](4.1-Components-Diagram)
   - [4.4 Class Diagram](4.4-Class-Diagram)
 - [5. Sources](5.-Sources)
 - [6. Attachments](6.-Attachments)
