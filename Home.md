@@ -1,9 +1,10 @@
 ---
 title: Home
 ---
+
 # Transport Chain Carbon Footprint Calculator Project
 
-- [1. Configuration management plan](Configuration-management-plan)
+- [1. Configuration management plan](Configuration management plan)
   - [1.1 Introduction](Configuration-management-plan#11-introduction)
   - [1.2 Software Configuration Management](Configuration-management-plan#12-software-configuration-management)
     - [1.2.1 SCM Roles and Responsibilities](Configuration-management-plan#121-scm-roles-and-responsibilities)
