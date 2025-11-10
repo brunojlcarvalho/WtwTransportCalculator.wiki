@@ -6,6 +6,7 @@ title: Home
 
 
 
+
 # Transport Chain Carbon Footprint Calculator Project
 
 - [1. Configuration management plan](1.-Configuration-management-plan)
@@ -16,11 +17,10 @@ title: Home
   - [1.3 Software Configuration Management Activities](1.3-Software-Configuration-Management-Activities)
     - [1.3.1 Configuration Identification](1.3.1-Configuration-Identification)
     - [1.3.2 Configuration Control](1.3.2-Configuration-Control)
-    - [1.3.3 Backup and Recovery Planning](1.3.3-Backup-and-Recovery-Planning)
-  - [1.4 Configuration Status And Accounting](1.4-Configuration-Status-And-Accounting)
-  - [1.5 Labels, Boards and Branches](1.5-Labels,-Boards-and-Branches)
-  - [1.6 Framework and Tools for Effective SCM Practices](1.6-Framework-and-Tools-for-Effective-SCM-Practices)
-  - [1.7 Glossary](1.7-Glossary)
+    - [1.3.3 Configuration Status And Accounting](1.4-Configuration-Status-And-Accounting)
+  - [1.4 Labels, Boards and Branches](1.5-Labels,-Boards-and-Branches)
+  - [1.5 Framework and Tools for Effective SCM Practices](1.6-Framework-and-Tools-for-Effective-SCM-Practices)
+  - [1.6 Glossary](1.7-Glossary)
 - [2. Test Case Outline](2.-Test-Case-Outline)
   - [2.1 Introduction](2.1-Introduction)
     - [2.1.1 Document Identifier](2.1.1-Document-Identifier)
