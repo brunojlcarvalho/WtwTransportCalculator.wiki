@@ -1,19 +1,13 @@
 ---
 title: Home
 ---
-
-
-
-
-
-
 # Transport Chain Carbon Footprint Calculator Project
 
 - [1. Configuration management plan](1.-Configuration-management-plan)
   - [1.1 Introduction](1.1-Introduction)
   - [1.2 Software Configuration Management](1.2-Software-Configuration-Management)
     - [1.2.1 SCM Roles and Responsibilities](1.2.1-SCM-Roles-and-Responsibilities)
-    - [1.2.2 Non-SCM members -> Dev Team](1.2.2-Non-SCM-members)
+    - [1.2.2 Non-SCM members -\> Dev Team](1.2.2-Non-SCM-members)
   - [1.3 Software Configuration Management Activities](1.3-Software-Configuration-Management-Activities)
     - [1.3.1 Configuration Identification](1.3.1-Configuration-Identification)
     - [1.3.2 Configuration Control](1.3.2-Configuration-Control)
@@ -46,9 +40,7 @@ title: Home
   - [3.4 Test Identification](3.4-Test-Identification)
   - [3.5 Feature pass or fail criteria](3.5-Feature-pass-or-fail-criteria)
 - [4. Diagrams](4.-Diagrams)
-  - [4.1 Use Cases Diagram](4.1-Use-Cases-Diagram)
-  - [4.2 Activity Diagram](4.2-Activity-Diagram)
-  - [4.3 Components Diagram](4.1-Components-Diagram)
-  - [4.4 Class Diagram](4.4-Class-Diagram)
+  - [4.1 Components Diagram](4.1-Components-Diagram)
+  - [4.2 Class Diagram](4.2-Class-Diagram)
 - [5. Sources](5.-Sources)
 - [6. Attachments](6.-Attachments)
