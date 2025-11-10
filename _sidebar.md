@@ -42,10 +42,8 @@
 
 [4. Diagrams](./4.%20Diagrams)
 
-* [4.1 Use Cases Diagram](./4.1%20Use%20Cases%20Diagram)
-* [4.2 Activity Diagram](./4.2%20Activity%20Diagram)
-* [4.3 Components Diagram](./4.1%20Components%20Diagram)
-* [4.4 Class Diagram](./4.2%20Class%20Diagram)
+* [4.1 Components Diagram](./4.1%20Components%20Diagram)
+* [4.2 Class Diagram](./4.2%20Class%20Diagram)
 
 [5. Sources](./5.%20Sources)
 
