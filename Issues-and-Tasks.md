@@ -1,3 +1,6 @@
+---
+title: 1.5 Issues and Tasks
+---
 ## Issues and Tasks
 
 As issues e as tasks podem ter um peso de 1 a 5:
