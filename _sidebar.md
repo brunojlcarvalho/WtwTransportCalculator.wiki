@@ -15,10 +15,9 @@
 [2. Tests Documentation](./2.%20Test%20Case%20Outline)
 
 * [2.1 Test Case Specification](./2.1%20Introduction)
- 
 * [2.2 Test Case Outlines](./2.2%20Details)
  
-[4. Diagrams](./4.%20Diagrams)
+[3. Diagrams](./3.%20Diagrams)
 
-* [4.1 Components Diagram](./4.1%20Components%20Diagram)
-* [4.2 Class Diagram](./4.2%20Class%20Diagram)
+* [3.1 Components Diagram](./3.1%20Components%20Diagram)
+* [3.2 Class Diagram](./3.2%20Class%20Diagram)
