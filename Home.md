@@ -8,6 +8,7 @@ title: Home
 
 
 
+
 # Transport Chain Carbon Footprint Calculator Project
 
 - [1. Configuration management plan](1.-Configuration-management-plan)
@@ -23,7 +24,7 @@ title: Home
   - [1.5 SDLC (Software Development Life Cycle)](1.6-SDLC-(Software-Development-Life-Cycle))
   - [1.6 Framework and Tools for Effective SCM Practices](1.7-Framework-and-Tools-for-Effective-SCM-Practices)
   - [1.7 Glossary](1.8-Glossary)
-- [2. Test Documentation](2.-Test-Documentation)
+- [2. Tests Documentation](2.-Tests-Documentation)
   - [2.1 Test Case Specification](2.1-Test-Case-Specification)
   - [2.2 Test Case Outlines](2.2-Test-Case-Outlines)
 - [3. Diagrams](3.-Diagrams)
