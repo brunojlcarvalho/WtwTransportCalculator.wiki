@@ -12,39 +12,13 @@
 * [1.7 Framework and Tools for Effective SCM Practices](./1.7%20Framework%20and%20Tools%20for%20Effective%20SCM%20Practices)
 * [1.8 Glossary ](./1.8%20Glossary)
 
-[2. Test Case Outline](./2.%20Test%20Case%20Outline)
+[2. Tests Documentation](./2.%20Test%20Case%20Outline)
 
-* [2.1 Introduction](./2.1%20Introduction)
-  * [2.1.1 Document Identifier](./2.1.1%20Document%20Identifier)
-  * [2.1.2 Scope](./2.1.2%20Scope)
-  * [2.1.3 References](./2.1.3%20References)
-  * [2.1.4 Glossary](./2.1.4%20Glossary)
-* [2.2 Details](./2.2%20Details)
-  * [2.2.1 Test Case Identifier](./2.2.1%20Test%20case%20identifier)
-  * [2.2.2 Goal or Associated Requirement/Functionality](./2.2.2%20Goal%20or%20Associated%20Requirement/Functionality)
-  * [2.2.3 Inputs](./2.2.3%20Inputs)
-  * [2.2.4 Initial State or Preconditions](./2.2.4%20Initial%20State%20or%20Preconditions)
-  * [2.2.5 Expected Results](./2.2.5%20Expected%20Results)
-  * [2.2.6 Special Procedures or STEPS](./2.2.6%20Special%20Procedures%20or%20STEPS)
-  * [2.2.7 Dependence on other cases](./2.2.7%20Dependence%20on%20other%20cases)
-
-[3. Test Case Specification](./3.%20Test%20Case%20Specification)
-
-* [3.1 Introduction](./3.1%20Introduction)
-  * [3.1.1 Document Identifier](./3.1.1%20Document%20Identifier)
-  * [3.1.2 Scope](./3.1.2%20Scope)
-  * [3.1.3 References](./3.1.3%20References)
-  * [3.1.4 Glossary](./3.1.4%20Glossary)
-* [3.2 Items to Test](./3.2%20Items%20to%20Test)
-* [3.3 Details of the testing approach](./3.3%20Details%20of%20the%20testing%20approach)
-* [3.4 Test Identification](./3.4%20Test%20Identification)
-* [3.5 Feature pass or fail criteria](./3.5%20Feature%20pass%20or%20fail%20criteria)
-
+* [2.1 Test Case Specification](./2.1%20Introduction)
+ 
+* [2.2 Test Case Outlines](./2.2%20Details)
+ 
 [4. Diagrams](./4.%20Diagrams)
 
 * [4.1 Components Diagram](./4.1%20Components%20Diagram)
 * [4.2 Class Diagram](./4.2%20Class%20Diagram)
-
-[5. Sources](./5.%20Sources)
-
-[6. Attachments](./6.%20Attachments)
