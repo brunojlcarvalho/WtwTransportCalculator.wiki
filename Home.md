@@ -9,6 +9,7 @@ title: Home
 
 
 
+
 # Transport Chain Carbon Footprint Calculator Project
 
 - [1. Configuration management plan](1.-Configuration-management-plan)
@@ -20,6 +21,7 @@ title: Home
     - [1.3.1 Configuration Identification](1.3.1-Configuration-Identification)
     - [1.3.2 Configuration Control](1.3.2-Configuration-Control)
     - [1.3.3 Configuration Status And Accounting](1.4-Configuration-Status-And-Accounting)
+    - [1.3.4 Code Quality Metrics](1.3.4-Code-Quality-Metrics)
   - [1.4 Labels, Boards and Branches](1.5-Labels,-Boards-and-Branches)
   - [1.5 SDLC (Software Development Life Cycle)](1.6-SDLC-(Software-Development-Life-Cycle))
   - [1.6 Framework and Tools for Effective SCM Practices](1.7-Framework-and-Tools-for-Effective-SCM-Practices)
