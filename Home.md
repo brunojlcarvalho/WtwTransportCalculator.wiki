@@ -12,9 +12,10 @@ title: Home
 
 
 
+
 # Transport Chain Emissions Calculator Project
 
-- [1. Configuration management plan](1.-Configuration-management-plan)
+- [1. Configuration Management Plan](1.-Configuration-management-plan)
   - [1.1 Introduction](1.1-Introduction)
   - [1.2 Software Configuration Management](1.2-Software-Configuration-Management)
     - [1.2.1 SCM Roles and Responsibilities](1.2.1-SCM-Roles-and-Responsibilities)
