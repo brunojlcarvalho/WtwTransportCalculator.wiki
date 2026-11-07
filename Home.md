@@ -1,20 +1,3 @@
----
-title: Home
----
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Transport Chain Emissions Calculator Project
 
 - [1. Configuration Management Plan](1.-Configuration-management-plan)
